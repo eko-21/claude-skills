@@ -15,7 +15,14 @@ Sammlung von Claude-Code-Skills. Jeder Skill liegt unter `.claude/skills/<name>/
 | `task-observer` | [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) (CC BY 4.0, Eoghan Henn und Mitwirkende) | Beobachtet Arbeitssitzungen und schlägt Verbesserungen für bestehende und neue Skills vor |
 | `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT) | Sucht passende Skills auf skills.sh und hilft beim Installieren |
 | `tiktok-autopost` | eigener Skill | Postet fertige Clips mit den gespeicherten Standard-Einstellungen auf TikTok (über den Videos-Connector) |
+| `humanizer-de` | [bndkts/copycraft](https://github.com/bndkts/copycraft) (MIT, Benedikt Scheungraber) | Entfernt deutsche KI-Marker (Floskeln, Nominalstil, Behördenton) aus Texten |
+| `texten-de` | ebenda | Schreibt deutsche Werbetexte von Grund auf (Überschriften, Nutzen, Handlungsaufrufe) |
+| `du-sie-check` | ebenda | Prüft, ob du/Sie im ganzen Text einheitlich ist |
+| `typografie-de` | ebenda | Deutsche Typografie: „Anführungszeichen“, Zahlen, Datum, Währung |
+| `brand-voice` | ebenda | Legt die Markenstimme fest und erzeugt `brand-brief.md`, an der sich die Text-Skills orientieren |
 
 Hinweis zu `ui-ux-pro-max`: Die Suchskripte brauchen Python 3 und werden vom Repo-Root aus aufgerufen (`.claude/skills/ui-ux-pro-max/scripts/search.py`).
 
 Hinweis zu `find-skills`: Mit `npx skills add … -g` installierte Skills landen im Container und sind nach einer Cloud-Sitzung wieder weg. Damit ein Skill dauerhaft bleibt, gehört er in dieses Repo unter `.claude/skills/`.
+
+Hinweis zu den deutschen Text-Skills: Sie stammen aus copycraft (Stand Commit 7d88d95). Die optionale gemeinsame Referenz liegt unter `shared/references/conversion-principles.md`.
