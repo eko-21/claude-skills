@@ -20,9 +20,12 @@ Sammlung von Claude-Code-Skills. Jeder Skill liegt unter `.claude/skills/<name>/
 | `du-sie-check` | ebenda | Prüft, ob du/Sie im ganzen Text einheitlich ist |
 | `typografie-de` | ebenda | Deutsche Typografie: „Anführungszeichen“, Zahlen, Datum, Währung |
 | `brand-voice` | ebenda | Legt die Markenstimme fest und erzeugt `brand-brief.md`, an der sich die Text-Skills orientieren |
+| `logo-design` | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) (MIT) | Logo-Design vom Briefing bis zu fertigen Dateien: Konzepte, saubere SVG-Logos, Tests (16 px, einfarbig), Präsentation, Export-Varianten |
 
 Hinweis zu `ui-ux-pro-max`: Die Suchskripte brauchen Python 3 und werden vom Repo-Root aus aufgerufen (`.claude/skills/ui-ux-pro-max/scripts/search.py`).
 
 Hinweis zu `find-skills`: Mit `npx skills add … -g` installierte Skills landen im Container und sind nach einer Cloud-Sitzung wieder weg. Damit ein Skill dauerhaft bleibt, gehört er in dieses Repo unter `.claude/skills/`.
 
 Hinweis zu den deutschen Text-Skills: Sie stammen aus copycraft (Stand Commit 7d88d95). Die optionale gemeinsame Referenz liegt unter `shared/references/conversion-principles.md`.
+
+Hinweis zu `logo-design`: Stand Commit e9eaddc. Die Skripte brauchen nur Python 3. Die Referenzbibliothek unter `assets/library/svg/` enthält 1.432 Logos fremder Marken; sie dienen nur zum Studieren und fallen nicht unter die MIT-Lizenz (siehe `.claude/skills/logo-design/TRADEMARKS.md`).
