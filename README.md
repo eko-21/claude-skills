@@ -54,3 +54,9 @@ Sammlung von Claude-Code-Skills. Jeder Skill liegt unter `.claude/skills/<name>/
 - Übernommen wurden nur die Skills selbst, ohne die Hooks der Original-Plugins (Superpowers, Impeccable, last30days, Caveman). Bei `last30days` fehlen die Demo-Bilder aus `assets/`.
 - Deutsche Text-Skills: Sie stammen aus copycraft (Stand Commit 7d88d95). Die optionale gemeinsame Referenz liegt unter `shared/references/conversion-principles.md`.
 - `logo-design`: Stand Commit e9eaddc. Die Skripte brauchen nur Python 3. Die Referenzbibliothek unter `assets/library/svg/` enthält 1.432 Logos fremder Marken; sie dienen nur zum Studieren und fallen nicht unter die MIT-Lizenz (siehe `.claude/skills/logo-design/TRADEMARKS.md`).
+
+## Agenten
+
+`.claude/agents/` enthält 283 Subagenten aus [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (MIT), dieselbe Auswahl, die `./scripts/install.sh --tool claude-code` installiert: Marketing, Paid Media, Sales, Design, Produkt, Projektmanagement, Engineering, Testing, Security, Finanzen, Spieleentwicklung und weitere. Claude ruft sie über das Agent-Tool auf, zum Beispiel „lass den TikTok-Strategen drüberschauen“.
+
+Hinweis: Claude lädt die Beschreibungen aller Agenten in jede Sitzung (rund 20.000 Tokens). Wer weniger Verbrauch will, löscht nicht benötigte Dateien aus `.claude/agents/`.
